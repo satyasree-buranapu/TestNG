@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Formy">
+        <groups>
+            <run>
+                <include name="Regression"></include>
+            </run>
+        </groups>
+    <test name="Filling form">
+        <classes>
+            <class name="org.example.TestNG"></class>
+        </classes>
+    </test>
+</suite>
